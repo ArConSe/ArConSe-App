@@ -1,0 +1,10 @@
+{
+  "watch": [
+    "src/utils/",
+    "src/hooks/",
+    "src/types/"
+  ],
+  "cwd": ".",
+  "command": "npx tsc -b",
+  "needs": "node_modules"
+}
